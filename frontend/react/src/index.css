@@ -1,0 +1,104 @@
+@import './styles/tokens.css';
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  color: var(--color-black-dark);
+  background-color: var(--color-bg-white);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-heading);
+  margin: 0;
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* Signature Figma Section Headings */
+.section-header {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.section-header--center {
+  align-items: center;
+  text-align: center;
+}
+
+.section-header--right {
+  align-items: flex-end;
+  text-align: right;
+}
+
+.section-eyebrow {
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 1.2;
+  color: var(--color-cyan-accent);
+}
+
+.section-eyebrow--blue {
+  color: var(--color-blue-accent);
+}
+
+.section-title {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: clamp(32px, 4vw, 60px);
+  line-height: 1.1;
+  color: var(--color-navy-dark);
+  text-shadow: var(--shadow-title);
+}
+
+@media (max-width: 768px) {
+  .section-header {
+    gap: 12px;
+  }
+
+  .section-eyebrow {
+    font-size: 13px;
+  }
+
+  .section-title {
+    font-size: 32px;
+    line-height: 1.15;
+  }
+}

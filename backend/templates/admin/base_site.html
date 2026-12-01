@@ -1,0 +1,43 @@
+{% extends "admin/base.html" %}
+
+{% block title %}{{ title }} | Dr. Arai Admin{% endblock %}
+
+{% block extrastyle %}
+{{ block.super }}
+<style>
+  :root {
+    --primary: #2977D5;
+    --secondary: #00296D;
+    --accent: #44C6E9;
+    --header-bg: #00296D;
+    --header-color: #FFF9FD;
+    --breadcrumbs-bg: #2977D5;
+  }
+  #header {
+    background: linear-gradient(90deg, #00296D 0%, #2977D5 100%);
+    color: #FFF9FD;
+  }
+  #branding h1, #branding h1 a:link, #branding h1 a:visited {
+    color: #FFF9FD;
+    font-weight: 700;
+  }
+  .module h2, .module caption, .inline-group h2 {
+    background: #00296D;
+  }
+  .button, input[type=submit], input[type=button], .submit-row input, a.button {
+    background: #2977D5;
+    border-radius: 8px;
+  }
+  .button.default, input[type=submit].default, .submit-row input.default {
+    background: #00296D;
+  }
+</style>
+{% endblock %}
+
+{% block branding %}
+<div id="site-name">
+  <a href="{% url 'admin:index' %}">
+    🦷 Dr. Arai — Панель заявок клиники (24/7)
+  </a>
+</div>
+{% endblock %}

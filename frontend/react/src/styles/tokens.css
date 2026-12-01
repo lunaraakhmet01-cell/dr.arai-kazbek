@@ -1,0 +1,35 @@
+:root {
+  /* Figma 60-30-15-5 Color System */
+  --color-bg-white: #FFF9FD;
+  --color-blue-sky: #D4E4F4;
+  --color-navy-dark: #00296D;
+  --color-black-dark: #252525;
+  --color-blue-accent: #2977D5;
+  --color-cyan-accent: #44C6E9;
+  --color-grey: #666666;
+  --color-grey-light: #D9D9D9;
+  --color-text-muted: #444444;
+
+  /* Typography */
+  --font-heading: 'Poppins', 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: 'Source Sans 3', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Elevation & Title Shadows from Figma Internal Only Canvas */
+  --shadow-title: 5px 5px 0px #D4E4F4;
+  --shadow-card-services: 5px 5px 20px #D4E4F4;
+  --shadow-card-mobile: 1px 1px 10px #D4E4F4;
+  --shadow-hero-circle: 5px 5px 10px 5px rgba(102, 102, 102, 0.2);
+  --shadow-navbar-mobile: 0px 1px 10px rgba(102, 102, 102, 0.15);
+
+  /* Radii */
+  --radius-card: 15px;
+  --radius-testimonial: 10px;
+  --radius-btn: 15px;
+  --radius-btn-mobile: 10px;
+  --radius-pill: 9999px;
+
+  /* Layout */
+  --container-max: 1440px;
+  --gutter-desktop: 90px;
+  --gutter-mobile: 20px;
+}
